@@ -3,8 +3,6 @@ dist/
 release/
 .DS_Store
 *.log
-.env
-.env.local
 *.tsbuildinfo
 .npmrc
 CLAUDE.md
@@ -15,7 +13,6 @@ GEMINI.md
 /.gemini
 /.cc-switch
 /.idea
-/.vscode
 vitest-report.json
 nul
 
@@ -29,3 +26,7 @@ copilot-api
 .history
 CODEBUDDY.md
 mainWindow.js
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
